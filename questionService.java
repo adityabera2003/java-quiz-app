@@ -5,7 +5,7 @@ public class questionService {
     String selection[]= new String[5];
 
     public questionService(){
-        questions[0]=new question(1,"what","java","c++","python","c","java");
+        questions[0]=new question(1,"Which data structure uses FIFO (First In First Out)?","Stack","Queue","Tree","Graph","Queue");
         questions[1]=new question(2,"what is capital of india","delhi","mumbai","kolkata","chennai","delhi");
         questions[2]=new question(3,"what is capital of tamilnadu","chennai","madurai","coimbatore","trichy","chennai");
         questions[3]=new question(4,"what is capital of karnataka","bangalore","mysore","mangalore","hubli","bangalore");
